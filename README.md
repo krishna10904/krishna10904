@@ -1,16 +1,17 @@
-## Hi there 👋
+![banner](./banner.svg)
 
-<!--
-**krishna10904/krishna10904** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🟥 about `git log --graph`
 
-Here are some ideas to get you started:
+```text
+* a1f3c9e (HEAD -> main) shipping: B-TECH
+* 7b2d4a1 learning: FULL STACK 
+* 3e9c0f2 init: hello world, I'm Krishna
+```
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🟥 stack `ls ~/stack`
+
+![stack](https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,python,git&theme=dark)
+
+### 🟥 stats
+
+![stats](https://streak-stats.demolab.com?user=krishna10904&theme=dark)

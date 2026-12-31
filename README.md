@@ -3,9 +3,9 @@
 ### 🟥 about `git log --graph`
 
 ```text
-* a1f3c9e (HEAD -> main) shipping: B-TECH
-* 7b2d4a1 learning: FULL STACK 
-* 3e9c0f2 init: hello world, I'm Krishna
+*  shipping: B-TECH
+* learning: FULL STACK 
+* init: hello world, I'm Krishna
 ```
 
 ### 🟥 stack `ls ~/stack`
